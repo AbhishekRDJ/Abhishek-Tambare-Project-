@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:5000/api/feedbacks";
+const BASE_URL = "https://abhishek-tambare-project.onrender.com/api/feedbacks";
 
 // Helper function for error handling
 async function handleResponse(response) {
